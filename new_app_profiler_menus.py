@@ -58,7 +58,7 @@ health-related challenges while feeling heard and respected.""")
     col1, col2 = st.columns([1, 3])
 
     with col1:
-        st.image("C:/Users/zahir/Downloads/copy_5754A7B4-0233-410F-9DDE-02B294EF5192.png", width=140)
+        st.image("copy_5754A7B4-0233-410F-9DDE-02B294EF5192.png", width=140)
 
     with col2:
         st.write("""I am Sasha-Leigh Allen, a University of the Western Cape (UWC) student pursuing a BCom (General) degree, 
@@ -181,3 +181,4 @@ elif menu == "Contact":
     email = "sashaleighallen@gmail.com"
     st.write(f"You can reach me at {email}.") 
     st.markdown("This page represents my journey into ethical AI and healthcare innovation.")
+
